@@ -1,0 +1,8 @@
+interface:
+  display_name: "美股估值"
+  short_description: "基于公开数据的美股经营分析、三情景预测与量化估值框架"
+  default_prompt: "使用 $us-stock-valuation 对这家美股上市公司进行经营分析、三情景预测和估值。"
+
+policy:
+  allow_implicit_invocation: true
+
